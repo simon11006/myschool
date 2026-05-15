@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4학년 1반 학급 관리</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav id="global-nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#/dashboard">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="2" width="7" height="7" rx="2" fill="#1d1d1f"/>
+          <rect x="11" y="2" width="7" height="7" rx="2" fill="#1d1d1f"/>
+          <rect x="2" y="11" width="7" height="7" rx="2" fill="#1d1d1f"/>
+          <rect x="11" y="11" width="7" height="7" rx="2" fill="#0071e3"/>
+        </svg>
+        <span>4학년 1반</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#/dashboard" data-nav="dashboard">대시보드</a></li>
+        <li><a href="#/roster" data-nav="roster">학생 목록</a></li>
+        <li><a href="#/attendance" data-nav="attendance">출석 관리</a></li>
+        <li><a href="#/grades" data-nav="grades">성적 관리</a></li>
+      </ul>
+      <button class="btn-primary nav-cta" onclick="location.hash='#/attendance'">출석 입력</button>
+    </div>
+  </nav>
+
+  <main id="view-root"></main>
+
+  <script src="students_data.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
